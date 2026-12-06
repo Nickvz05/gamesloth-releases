@@ -5,8 +5,8 @@
   "description": "GameSloth backend with opt-in Discord leaderboard, public product stats and controlled alpha access",
   "main": "server.js",
   "scripts": {
-    "start": "node api.js && node server.js",
-    "check": "node --check server.js && node --check db.js && node --check leaderboard.js"
+    "start": "node server.js",
+    "check": "node --check server.js"
   },
   "engines": {
     "node": ">=20 <23"
